@@ -377,6 +377,15 @@ document.addEventListener("DOMContentLoaded", () => {
           >
           <p>Memulai Dasar Pemrograman untuk Menjadi Pengembang Software</p>
         </div>
+
+        <div class="gallery-item">
+          <img
+            src="img/cert/dicoding/belajar-dasar-sql.png"
+            alt="belajar dasar sql"
+            loading="lazy"
+          >
+          <p>Belajar Dasar <i>Structured Query Language</i> (SQL)</p>
+        </div>
       `;
     } else if (category === "ai") {
       title.textContent = "Sertifikasi Kecerdasan Buatan";
@@ -416,7 +425,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       `;
     } else {
-      title.textContent = "Sertifikasi UI/UX & Desain Grafis";
+      title.textContent = "Sertifikasi UI/UX, Desain Grafis, dll.";
 
       gallery.innerHTML = `
         <div class="gallery-item">
@@ -435,6 +444,24 @@ document.addEventListener("DOMContentLoaded", () => {
             loading="lazy"
           >
           <p>UI/UX Design</p>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="img/cert/dicoding/belajar-dasar-visualisasi-data.png"
+            alt="Sertifikat Belajar Dasar Visualisasi Data"
+            loading="lazy"
+          >
+          <p>Dasar Visualisasi Data</p>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="img/cert/dicoding/belajar-dasar-data-science.png"
+            alt="Sertifikat Dasar Data Science"
+            loading="lazy"
+          >
+          <p>Dasar Data Science</p>
         </div>
       `;
     }
