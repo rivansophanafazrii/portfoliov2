@@ -390,6 +390,30 @@ document.addEventListener("DOMContentLoaded", () => {
           >
           <p>Dasar Artificial Intelligence</p>
         </div>
+        <div class="gallery-item">
+          <img
+            src="img/cert/dicoding/ai-praktis-untuk-produktivitas.png"
+            alt="Sertifikat AI Praktis untuk Produktivitas"
+            loading="lazy"
+          >
+          <p>AI Praktis untuk Produktivitas</p>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/cert/dicoding/prompt-engineering-u-software-dev.png"
+            alt="Sertifikat Prompt Engineering untuk Software Development"
+            loading="lazy"
+          >
+          <p>Prompt Engineering untuk Software Development</p>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/cert/dicoding/belajar-penggunaan-gen-ai.png"
+            alt="Sertifikat Belajar Penggunaan Generatif AI"
+            loading="lazy"
+          >
+          <p>Belajar Penggunaan Generatif AI</p>
+        </div>
       `;
     } else {
       title.textContent = "Sertifikasi UI/UX & Desain Grafis";
